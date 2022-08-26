@@ -1,2 +1,2 @@
 Welcome to the react-native-share wiki!
-123
+android file:///data/user/0/{app-name}/files/{file-name}.jpg

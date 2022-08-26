@@ -1,4 +1,7 @@
 Welcome to the react-native-share wiki!
 ```
-android file:///data/user/0/{app-name}/files/{file-name}.jpg
+Devices
+android  file:///data/user/0/{app-name}/files/{file-name}.jpg ;
+
+ios      /var/mobile/Containers/Data/Application/{app-key}/Documents/{file-name}.jpg ;
 ```
